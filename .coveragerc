@@ -1,0 +1,35 @@
+# Coverage Configuration File
+
+[run]
+source = .
+omit = 
+    */venv/*
+    */virtualenv/*
+    */.venv/*
+    */tests/*
+    */test_*.py
+    *_test.py
+    setup.py
+    */site-packages/*
+
+[report]
+precision = 2
+show_missing = True
+skip_covered = False
+
+exclude_lines =
+    pragma: no cover
+    def __repr__
+    raise AssertionError
+    raise NotImplementedError
+    if __name__ == .__main__.:
+    if TYPE_CHECKING:
+    @abstractmethod
+    @abc.abstractmethod
+
+[html]
+directory = htmlcov
+title = Sales Analytics API Coverage Report
+
+[xml]
+output = coverage.xml
